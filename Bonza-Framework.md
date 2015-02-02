@@ -9,6 +9,22 @@ The design of the Bonza language is based on the following principles:
 * static typing
 * loose coupling
 
+### Data Types
+
+* `<integer/>`
+* `<float/>`
+* `<string/>`
+* `<array>` _data-type_ `</array>`
+* `<type name="?"/>`
+* `<applet name="?"/>`
+* `<tag name="?">` _data-type_ `</tag>`
+* `<all><tag name="?">` _data-type_ `</tag>` . . . `</all>`
+* `<any><tag name="?">` _data-type_ `</tag>` . . . `</any>`
+
+### Expressions
+
+### Statements
+
 ### Applets
 
 An applet is defined as an XML element with the following structure:
