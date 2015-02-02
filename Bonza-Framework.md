@@ -12,16 +12,20 @@ The design of the Bonza language is based on the following principles:
 ### Data Types
 
 * `<integer/>`
-* `<float/>`
+* `<number/>`
 * `<string/>`
 * `<array>` _data-type_ `</array>`
 * `<type name="?"/>`
-* `<applet name="?"/>`
 * `<tag name="?">` _data-type_ `</tag>`
-* `<all><tag name="?">` _data-type_ `</tag>` . . . `</all>`
-* `<any><tag name="?">` _data-type_ `</tag>` . . . `</any>`
+* `<all>` _group-type_ . . . `</all>`
+* `<any>` _group-type_ . . . `</any>`
+* `<func>` _argument-type_ _result-type_ `</func>`
+* `<applet name="?"/>`
 
 ### Expressions
+
+* `<calc value="?">` _statements_ `</calc>`
+* `<str text="?">` _statements_ `</str>`
 
 ### Statements
 
