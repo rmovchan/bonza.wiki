@@ -1,6 +1,6 @@
 ## Introduction
 
-Bonza Framework is designed to simplify writing and maintaining web applications by implementing a declarative, XML-based, language for defining _applets_ - objects that have visual representation and behavior. An applet is attached to an element on a web page and determines its content and reaction to events. Applets can be nested to create a web page of an arbitrary complexity.
+Bonza Framework is designed to simplify writing and maintaining web applications by using a declarative, XML-based, language for defining _applets_ - objects that have visual representation and behavior. An applet is attached to an element on a web page and determines its content and reaction to events. Applets can be nested to create a web page of an arbitrary complexity.
 
 ## The Bonza language
 
@@ -15,12 +15,13 @@ The design of the Bonza language is based on the following principles:
 * `<number/>`
 * `<string/>`
 * `<array>` _data-type_ `</array>`
-* `<type name="?"/>`
-* `<tag name="?">` _data-type_ `</tag>`
-* `<all>` _group-type_ . . . `</all>`
-* `<any>` _group-type_ . . . `</any>`
+* `<tag name="?">` _data-type_ `</tag>` or `<tag name="?" />`
+* `<all>` _members_ `</all>`
+* `<any>` _variants_ `</any>`
 * `<func>` _argument-type_ _result-type_ `</func>`
-* `<applet name="?"/>`
+* `<action/>`
+* `<applet name="?" />`
+* `<type name="?" />`
 
 ### Expressions
 
@@ -28,6 +29,11 @@ The design of the Bonza language is based on the following principles:
 * `<str text="?">` _statements_ `</str>`
 
 ### Statements
+
+* `<def name="?">` _expression_ `</def?`
+* `<test cond="?">` _statements_ `</test>`
+* `<all>` _statements_ `</all>`
+* `<any>` _statements_ `</any>`
 
 ### Applets
 
