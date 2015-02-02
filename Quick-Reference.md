@@ -27,6 +27,7 @@ The design of the Bonza language is based on the following principles:
 
 * `<calc value="?">` _statements_ `</calc>`
 * `<str text="?">` _statements_ `</str>`
+* `<group>` _statements_ `</group>`
 
 ### Statements
 
