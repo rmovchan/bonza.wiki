@@ -11,6 +11,8 @@ The design of the Bonza language is based on the following principles:
 * static typing
 * loose coupling
 
+### Applets
+
 An applet is defined as an XML element with the following structure:
 
      <applet name="name">
@@ -22,3 +24,4 @@ An applet is defined as an XML element with the following structure:
          receive section
      </applet>
 
+### Libraries
